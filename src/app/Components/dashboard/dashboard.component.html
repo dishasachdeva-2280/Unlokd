@@ -1,1 +1,42 @@
-<p>dashboard works!</p>
+<div class="main">
+    <div class="top-section">
+       <div class="left-side">
+         <img src="../../../assets/dashboard/logo.png">
+       </div>
+      <div class="mid-side">
+    <div class="option" [ngClass]="{'selected': selectedoption === 'Dashboard'}" (click)="selectoption('Dashboard')">
+        <img src="../../../assets/dashboard/dashboard.png">
+        <span>Dashboard</span>
+    </div>
+    <div class="option" [ngClass]="{'selected': selectedoption === 'Action Plan'}" (click)="selectoption('Action Plan')">
+        <img src="../../../assets/dashboard/action.png">
+        <span>Action Plan</span>
+    </div>
+    <div class="option" [ngClass]="{'selected': selectedoption === 'Settings'}" (click)="selectoption('Settings')">
+        <img src="../../../assets/dashboard/settings.png">
+        <span>Settings</span>
+    </div>
+</div>
+       <div class="right-side">
+ <div class="namedisplay"><span class="client_name">Michael</span></div>
+      
+      <div class="welcome-container" (click)="toggleDropdown($event)">
+        <div class="profile-container">
+          <mat-icon>person</mat-icon>
+
+          <div class="dropdown" *ngIf="dropdownOpen">
+           
+            <a class="dropdown-item" (click)="logout()">
+              <mat-icon>logout</mat-icon>
+              <span>Logout</span>
+            </a>
+          </div>
+        </div>
+        
+      </div>
+       </div>
+    </div>
+    <div class="bottom-section">
+        <router-outlet></router-outlet>
+    </div>
+</div>

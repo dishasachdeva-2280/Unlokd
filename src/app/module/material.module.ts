@@ -28,7 +28,7 @@ import { MatTabsModule } from '@angular/material/tabs';
 import { MatSlideToggleModule } from '@angular/material/slide-toggle';
 import { MatMenuModule } from '@angular/material/menu';
 import { ReactiveFormsModule } from '@angular/forms';
-
+import {ProgressBarMode, MatProgressBarModule} from '@angular/material/progress-bar';
 
 @NgModule({
   declarations: [],
@@ -37,7 +37,7 @@ import { ReactiveFormsModule } from '@angular/forms';
   ],
   exports: [
     MatButtonModule,
-    
+    MatProgressBarModule,
     MatIconModule,
     MatToolbarModule,
     MatSidenavModule,

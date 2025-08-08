@@ -1,0 +1,57 @@
+<div class="main">
+   <div class="profile-box">
+    <div class="content">
+       <span class="box-heading">Profile</span>
+       <span class="box-subheading">Please enter the following details</span>
+        <form  class="detailsform" >
+          <!-- Name Field -->
+          <div class="form-field-container">
+            <mat-form-field appearance="outline">
+              <input matInput placeholder="Name" >
+            </mat-form-field>
+           
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-field-container">
+            <mat-form-field appearance="outline">
+              <input matInput placeholder="Email" >
+            </mat-form-field>
+            
+          </div>
+
+          <!-- Phone Field -->
+          <div class="form-field-container">
+            <mat-form-field appearance="outline">
+              <div style="display: flex; align-items: center">
+                <mat-select style="width: 120px; margin-right: 8px" #countrySelect>
+                  <mat-option *ngFor="let country of countries" [value]="country.code">
+                    {{ country.code }} {{country.name}}
+                  </mat-option>
+                </mat-select>
+                <input matInput placeholder="Phone Number" >
+              </div>
+            </mat-form-field>
+           
+          </div>
+
+        
+
+         
+
+          <!-- Google Business URL -->
+          <div class="form-field-container">
+            <mat-form-field appearance="outline">
+              <input matInput placeholder="Password"  >
+            </mat-form-field>
+             
+          </div>
+
+          <div class="login-button">
+            <button type="submit">SUBMIT</button>
+          </div>
+          
+        </form>
+    </div>
+   </div>
+</div>
